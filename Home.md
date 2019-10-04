@@ -2,4 +2,6 @@
 ![Image](https://github.com/tngo6217/Trinh-Ngo/blob/master/Capture.PNG)
 ![Image](https://github.com/tngo6217/Trinh-Ngo/blob/master/string%202.PNG)
 ![Image](https://github.com/tngo6217/Trinh-Ngo/blob/master/string.PNG)
+![Image](https://github.com/tngo6217/Trinh-Ngo/blob/master/Capture.PNG)
+![Iamge](https://github.com/tngo6217/Trinh-Ngo/blob/master/Capture1.PNG)
 Welcome to the Trinh-Ngo wiki!
